@@ -1,0 +1,6 @@
+{
+  "name": "Shree Gopal Travels",
+  "description": "Premium Bus Booking Platform for Shree Gopal Travels with admin controls, seat selection, and offline ticketing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
